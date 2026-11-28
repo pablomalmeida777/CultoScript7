@@ -175,7 +175,9 @@
     .recurso strong { display: block; margin-bottom: 4px; }
     .recurso span { color: var(--suave); font-size: 0.95rem; }
 
-    .editor { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--linha); }
+    .editores { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .editores img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--linha); }
+    @media (max-width: 720px) { .editores { grid-template-columns: 1fr; } }
 
     ol.passos { max-width: 600px; margin: 0 auto; padding-left: 1.3em; }
     ol.passos li { margin-bottom: 8px; }
@@ -238,10 +240,10 @@
 
     <section>
       <h2>O editor</h2>
-      <picture>
-        <source srcset="editor.png" media="(prefers-color-scheme: dark)">
-        <img class="editor" src="editor-claro.png" alt="Editor de programação do CultoScript7" width="1920" height="1020" loading="lazy">
-      </picture>
+      <div class="editores">
+        <img src="editor-claro.png" alt="Editor do CultoScript7 no modo claro" width="1920" height="1020" loading="lazy">
+        <img src="editor.png" alt="Editor do CultoScript7 no modo escuro" width="1920" height="1020" loading="lazy">
+      </div>
     </section>
 
     <section>
