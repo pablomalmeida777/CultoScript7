@@ -15,13 +15,11 @@
   --linha: color-mix(in srgb, var(--texto) 9%, transparent);
   --borda: color-mix(in srgb, var(--texto) 11%, transparent);
   --aba-ativa-fundo: color-mix(in srgb, var(--acento) 16%, transparent);
-  --sombra: rgba(0, 0, 0, 0.45);
 }
 [data-modo="claro"] {
   --fundo-a: color-mix(in srgb, var(--fundo), white 60%);
   --fundo-b: color-mix(in srgb, var(--fundo), black 3%);
   --borda: rgba(255, 255, 255, 0.7);
-  --sombra: rgba(10, 20, 50, 0.22);
 }
 
 /* ── Base ──────────────────────────────────────────────── */
@@ -51,9 +49,7 @@ body {
     rgb(from var(--fundo-a) r g b / var(--op)),
     rgb(from var(--fundo-b) r g b / var(--op)));
   border: 1px solid var(--borda);
-  box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.06) inset,
-    0 8px 22px var(--sombra);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06) inset;
   overflow: hidden;
 }
 .card::before { /* brilho sutil no topo */
